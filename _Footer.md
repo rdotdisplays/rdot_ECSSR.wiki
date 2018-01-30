@@ -1,1 +1,1 @@
-`<h1>Test</h1>`![](http://rdotdisplays.com/img/logordotblack.png)
+`The Future Of Displays`![](http://rdotdisplays.com/img/logordotblack.png)
