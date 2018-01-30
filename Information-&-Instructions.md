@@ -42,7 +42,6 @@ byte states[10] = {
  B1111011 //9
 };
 
-
 void setup() {
   // put your setup code here, to run once:
   ECD.init();
