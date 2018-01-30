@@ -1,6 +1,6 @@
 # rdot display - an ultra energy efficient electronic paper 
 
-Features: 
+ECSSR Features: 
 * Bendable
 * 120um Thinn
 * Reflective
