@@ -13,4 +13,10 @@ _On this page you'll find drivers and guidelines to start using the rdot display
 * ECSSR
 * ECS
 
+## Using the library with rdot displays
+1. Download the rdot_ECSSR library and put in your "projects/libraries" folder. 
+2. Include the library in your Arduino sketch:
+`#include <rdot_ECSSR.h>`
+3. 
+`rdot_ECSSR ECD(12, 13, 10, 11, 210, 30, 300, 2);` 
  
