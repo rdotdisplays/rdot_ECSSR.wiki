@@ -22,7 +22,8 @@ _On this page you'll find drivers and guidelines to start using the rdot display
 
 
 ### Example Scetch
-`#include <rdot_ECSSR.h>
+```
+#include <rdot_ECSSR.h>
 //latch_pin, clock_pin, data_pin, oe_pin, oxidation_time, reoxidation_time, reduction_time, number_of_registers);
 
 rdot_ECSSR ECD(12, 13, 10, 11, 210, 30, 300, 2);
@@ -55,4 +56,5 @@ void loop() {
     ECD.update(nextState);
     delay(2000);
   }
-}`
+}
+```
