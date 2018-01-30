@@ -1,1 +1,1 @@
-`The Future Of Displays`![](http://rdotdisplays.com/img/logordotblack.png)
+`True Electronic Paper`![](http://rdotdisplays.com/img/logordotblack.png)
