@@ -1,0 +1,1 @@
+![](http://rdotdisplays.com/img/logordotblack.png)
