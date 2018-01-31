@@ -22,7 +22,7 @@ _On this page you'll find drivers and guidelines to start using the rdot display
 4. Init the display in by calling the init function `ECD.init();` 
 5. Display whatever suits you with by using the update function with an array with bytes  `ECD.update(nextState[]);`
 
-### Example Scetch
+### Example Sketch
 ```
 #include <rdot_ECSSR.h>
 //latch_pin, clock_pin, data_pin, oe_pin, oxidation_time, reoxidation_time, reduction_time, number_of_registers);
