@@ -19,7 +19,7 @@ _On this page you'll find drivers and guidelines to start using the rdot display
 `#include <rdot_ECSSR.h>`
 3. Create an instance of the rdot_ECSSR class
 `rdot_ECSSR ECD(int latch_pin, int clock_pin, int data_pin, int oe_pin, int brightify_time, int rebrightify_time, int darkyfy_time, int number_of_registers);` 
-4. Init the display in by calling the init function `ECD.init();` 
+4. Init the display by calling the init function `ECD.init();` 
 5. Display whatever suits you with by using the update function with an array with bytes  `ECD.update(nextState[]);`
 
 ### Example Sketch
